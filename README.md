@@ -1,11 +1,11 @@
-lfspkg
+**lfspkg**
 
-is a ~400 line python3 package manager for LFS 12.4 (sysvinit).
+lfspkg is a ~400 line python3 package manager for LFS 12.4 (sysvinit).
 scrapes the BLFS and SLFS 12.4 books directly. resolves dependencies and stuff, uses nproc for compiling.
 
 (nproc checks how many CPU cores you have and uses all of them during compilation.)
 
-features
+**features**
 
 • searches BLFS and SLFS 12.4 index and caches them locally (and GLFS if you uncomment the 7th line inside of the lfspkg source code)
 • checks for existing packages. if found, asks the user whether they want to reinstall the package or not
@@ -13,13 +13,13 @@ features
 • snapshots /usr, /etc, and /opt before and after install to log files into /var/lib/lfspkg/(pkg).list
 • falls back to printing the book's install instructions (most of the time)
 
-install
+**installation**
 
 sh
 wget -O lfspkg https://raw.githubusercontent.com/cachepxmp4/lfs-package-manager/main/lfspkg-v3.py
 su -c "install -m 755 lfspkg /usr/local/bin/lfspkg"
 
-usage
+**usage**
 
 lfspkg info <pkg> <- gives information about the packages dependencies, and the instructions for manually installing said package.
 lfspkg <pkg> <- finds and installs said package inputted by the user.
