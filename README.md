@@ -21,6 +21,15 @@ wget -O lfspkg https://raw.githubusercontent.com/cachepxmp4/lfs-package-manager/
 
 su -c "install -m 755 lfspkg /usr/local/bin/lfspkg"
 
+
+**uninstaller**
+
+su -c "rm -f /usr/local/bin/lfspkg"
+
+su -c "rm -rf /var/lib/lfspkg /var/cache/lfspkg /etc/lfspkg"
+
+
+
 **usage**
 
 lfspkg info <pkg> <- gives information about the packages dependencies, and the instructions for manually installing said package.
@@ -37,35 +46,3 @@ lfspkg clean <- nearly the same as the --all flag, just cleans less
 
 lfspkg <- prints the commands that lfspkg has to offer
 
-
-
-
-
-
-**UNINSTALL SCRIPT SOON**
-
-**UNINSTALL SCRIPT SOON**
-
-**UNINSTALL SCRIPT SOON**
-
-**UNINSTALL SCRIPT SOON**
-
-**UNINSTALL SCRIPT SOON**
-
-**UNINSTALL SCRIPT SOON**
-
-**UNINSTALL SCRIPT SOON**
-
-**UNINSTALL SCRIPT SOON**
-
-**UNINSTALL SCRIPT SOON**
-
-**UNINSTALL SCRIPT SOON**
-
-**UNINSTALL SCRIPT SOON**
-
-**UNINSTALL SCRIPT SOON**
-
-**UNINSTALL SCRIPT SOON**
-
-**UNINSTALL SCRIPT SOON**
