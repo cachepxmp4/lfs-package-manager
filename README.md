@@ -26,7 +26,7 @@ su -c "install -m 755 lfspkg /usr/local/bin/lfspkg"
 
 su -c "rm -f /usr/local/bin/lfspkg"
 
-su -c "rm -rf /var/lib/lfspkg /var/cache/lfspkg /etc/lfspkg"
+su -c "rm -rf /var/lib/lfspkg /var/tmp/lfspkg-cache /var/tmp/lfspkg-build*"
 
 
 
