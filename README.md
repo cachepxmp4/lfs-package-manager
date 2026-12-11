@@ -1,8 +1,7 @@
 lfspkg
 
 a ~400-line python3 package manager for LFS 12.4 (sysvinit).
-scrapes the BLFS and SLFS 12.4 books directly so you don't need a separate ports tree or build recipes. resolves dependencies, compiles on all cores, and tracks installed files so packages can be cleanly removed.
-only uses python3 stdlib + base LFS tools (wget, tar, bash).
+scrapes the BLFS and SLFS 12.4 books directly so you don't need a separate ports tree or build recipes. resolves dependencies and stuff, uses nproc for compiling. (nproc checks how many CPU cores you have and uses all of them during compilation.)
 
 features
 
@@ -20,18 +19,6 @@ su -c "install -m 755 lfspkg /usr/local/bin/lfspkg"
 
 usage
 
-sh
-lfspkg <pkg>          # search, resolve deps, build, install & track
-lfspkg info <pkg>     # check deps, links & commands without building
-lfspkg list           # show tracked packages
-lfspkg remove <pkg>   # delete tracked files & prune empty dirs
-lfspkg clean          # wipe leftover /var/tmp/lfspkg-build-* dirs
-lfspkg clean --all    # wipe build dirs + cached book indexes
-
-
-examples
-
-sh
 lfspkg info fastfetch
 lfspkg htop
 lfspkg list
