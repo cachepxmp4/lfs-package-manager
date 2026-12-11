@@ -22,10 +22,16 @@ su -c "install -m 755 lfspkg /usr/local/bin/lfspkg"
 **usage**
 
 lfspkg info <pkg> <- gives information about the packages dependencies, and the instructions for manually installing said package.
+
 lfspkg <pkg> <- finds and installs said package inputted by the user.
+
 lfspkg list <- lists all packages installed using lfspkg
+
 lfspkg remove <pkg> removes said package inputted by the user.
+
 lfspkg clean --all <- clears cache and index.
+
 lfspkg clean <- nearly the same as the --all flag, just cleans less
+
 lfspkg <- prints the commands that lfspkg has to offer
 
