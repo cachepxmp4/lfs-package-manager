@@ -7,11 +7,11 @@ scrapes the BLFS and SLFS 12.4 books directly. resolves dependencies and stuff, 
 
 **features**
 
-• searches BLFS and SLFS 12.4 index and caches them locally (and GLFS if you uncomment the 7th line inside of the lfspkg source code)
-• checks for existing packages. if found, asks the user whether they want to reinstall the package or not
-• reuses existing tarballs found in /sources
-• snapshots /usr, /etc, and /opt before and after install to log files into /var/lib/lfspkg/(pkg).list
-• falls back to printing the book's install instructions (most of the time)
+ searches BLFS and SLFS 12.4 index and caches them locally (and GLFS if you uncomment the 7th line inside of the lfspkg source code)
+ checks for existing packages. if found, asks the user whether they want to reinstall the package or not
+ reuses existing tarballs found in /sources
+ snapshots /usr, /etc, and /opt before and after install to log files into /var/lib/lfspkg/(pkg).list
+ falls back to printing the book's install instructions (most of the time)
 
 **installation**
 
