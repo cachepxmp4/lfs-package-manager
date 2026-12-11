@@ -1,4 +1,5 @@
-**lfspkg**
+**lfspkg** **also don't expect this to be a full fledged package manager, this really isnt a very complicated script.*
+
 
 lfspkg is a ~400 line python3 package manager for LFS 12.4 (sysvinit).
 scrapes the BLFS and SLFS 12.4 books directly. resolves dependencies and stuff, uses nproc for compiling.
