@@ -17,6 +17,7 @@ scrapes the BLFS and SLFS 12.4 books directly. resolves dependencies and stuff, 
 
 sh
 wget -O lfspkg https://raw.githubusercontent.com/cachepxmp4/lfs-package-manager/main/lfspkg-v3.py
+
 su -c "install -m 755 lfspkg /usr/local/bin/lfspkg"
 
 **usage**
