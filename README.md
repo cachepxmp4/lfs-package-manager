@@ -8,11 +8,10 @@ scrapes the BLFS and SLFS 12.4 books directly. resolves dependencies and stuff, 
 
 **features**
 
- searches BLFS and SLFS 12.4 index and caches them locally (and GLFS if you uncomment the 7th line inside of the lfspkg source code)
  checks for existing packages. if found, asks the user whether they want to reinstall the package or not
- reuses existing tarballs found in /sources
+ reuses existing tarballs found in /sources (if said package is already installed. or if its just there.)
  snapshots /usr, /etc, and /opt before and after install to log files into /var/lib/lfspkg/(pkg).list
- falls back to printing the book's install instructions (most of the time)
+ falls back to printing the book's install instructions if the automated install fails. (some times)
 
 **installation**
 
@@ -22,7 +21,7 @@ wget -O lfspkg https://raw.githubusercontent.com/cachepxmp4/lfs-package-manager/
 su -c "install -m 755 lfspkg /usr/local/bin/lfspkg"
 
 
-**uninstaller**
+**removal**
 
 su -c "rm -f /usr/local/bin/lfspkg"
 
@@ -46,3 +45,5 @@ lfspkg clean <- nearly the same as the --all flag, just cleans less
 
 lfspkg <- prints the commands that lfspkg has to offer
 
+
+*ok* have fun, remember. **THIS ONLY SEARCHES IN THE BLFS/SLFS BOOKS, IF YOU WANT AN ACTuAL PACKAGE MANAGER. THEN GOOD LUCK**
