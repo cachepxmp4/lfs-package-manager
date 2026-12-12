@@ -46,4 +46,4 @@ lfspkg clean <- nearly the same as the --all flag, just cleans less
 lfspkg <- prints the commands that lfspkg has to offer
 
 
-*ok* have fun, remember. **THIS ONLY SEARCHES IN THE BLFS/SLFS BOOKS, IF YOU WANT AN ACTuAL PACKAGE MANAGER. THEN GOOD LUCK**
+*ok* have fun, remember. **THIS ONLY SEARCHES THE BLFS/SLFS BOOKS FOR INPUTTED PACKAGE, SO DON'T BE SURPRISED WHEN A PACKAGE YOU WANT DOESEN'T EXIST** Ok, thanks for listening to my speech. goodbye
